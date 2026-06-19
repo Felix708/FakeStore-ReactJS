@@ -84,7 +84,7 @@ export default function App() {
               <div className="flex justify-between my-10">
                 <h1 className="text-2xl font-bold">Daftar Produk Populer</h1>
                 {/* pindah halaman(pengganti a href): Link to */}
-                <Link to="/Products">
+                <Link to="/products">
                   <Button className="bg-linear-to-r from-cyan-400 via-cyan-500 to-cyan-600 text-white hover:bg-linear-to-br focus:ring-cyan-300 dark:focus:ring-cyan-800">
                     Selengkapnya
                   </Button>

@@ -55,13 +55,10 @@ export default function NavbarComponent() {
                         <span className="block text-sm">Platzi Fake Store Web</span>
                         <span className="block truncate text-sm font-medium">Update Beta 1.0</span>
                     </DropdownHeader>
-                    <Link to="/Profiles">
+                    <Link to="/profiles">
                         <DropdownItem>Profile</DropdownItem>
                     </Link>
                     <DropdownItem>Settings</DropdownItem>
-                    <Link to="/Rankings">
-                        <DropdownItem>Rankings</DropdownItem>
-                    </Link>
                     <DropdownDivider />
                     <DropdownItem>Sign out</DropdownItem>
                 </Dropdown>

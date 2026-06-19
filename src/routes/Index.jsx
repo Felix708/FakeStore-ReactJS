@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router-dom";
+import { createHashRouter } from "react-router-dom";
 import App from "../App";
 import Products from "../pages/Products";
 import Template from "../Template";
@@ -9,7 +9,7 @@ import CategoryProducts from "../pages/CategoryProducts";
 import CartCheckout from "../pages/CartCheckout";
 import { Auth } from "../middleware/Auth";
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
     {
         // 
         path: "/",
